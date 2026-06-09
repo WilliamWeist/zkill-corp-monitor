@@ -1,0 +1,19 @@
+[package]
+name = "zkill_corp_monitor"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+# ERROR HANDLING
+thiserror = "2.0.18"
+anyhow = "1.0.102"
+# CONFIGURATION
+directories = "6.0.0"
+# HTTP REQUEST
+reqwest = { version = "0.13.4", features = ["blocking"] }
+# SERIALIZATION & DESERIALIZATION
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+toml = "1.1.2"
+# DISCORD WEBHOOK
+discord-webhook-rs = "1.0.5"
