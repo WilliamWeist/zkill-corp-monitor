@@ -1,19 +1,19 @@
 [package]
 name = "zkill_corp_monitor"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 
 [dependencies]
 # ERROR HANDLING
-thiserror = "2.0.18"
-anyhow = "1.0.102"
+thiserror = "2.0.21"
+anyhow = "1.0.105"
 # CONFIGURATION
 directories = "6.0.0"
 # HTTP REQUEST
-reqwest = { version = "0.13.4", features = ["blocking"] }
+reqwest = { version = "0.13.5", features = ["blocking", "gzip"] }
 # SERIALIZATION & DESERIALIZATION
-serde = { version = "1.0.228", features = ["derive"] }
-serde_json = "1.0.150"
-toml = "1.1.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+toml = "1.1.3"
 # DISCORD WEBHOOK
 discord-webhook-rs = "1.0.5"

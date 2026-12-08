@@ -43,7 +43,8 @@ Run once to generate template configuration file.
 
 ### Authors
 
-William Weist 
+William Weist
+
 ![Static Badge](https://img.shields.io/badge/william__weist-Discord-5865F2?style=flat)
 
 
